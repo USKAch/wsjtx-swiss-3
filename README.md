@@ -4,6 +4,15 @@
 
 WSJT-SWISS 3 is an edition of [WSJT-X](https://wsjt.sourceforge.io/wsjtx.html) for the **Swiss XMAS Contest** of the USKA. During a contest QSO in FT4, the stations exchange their canton (ZH, BE, …). WSJT-SWISS 3 logs the QSOs, creates the Cabrillo log and submits it directly to the USKA log portal.
 
+## Contest frequencies
+
+**Contestfrequenzen · Fréquences du contest · Frequenze del contest · Contest frequencies**
+
+| Band | Frequency (dial) |
+|---|---|
+| 80 m | **3580 kHz** |
+| 40 m | **7055 kHz** |
+
 ## Download
 
 **Herunterladen · Télécharger · Scaricare · Download**
